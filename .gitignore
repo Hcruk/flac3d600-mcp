@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.py[cod]
+.env*
+*.pem
+*.key
+*.log
+*.his
+*.sav
+*.f3sav
+*.exe
+*.dll
+*.zip
+*.local.*
+.codex/
+.vscode/
+.idea/

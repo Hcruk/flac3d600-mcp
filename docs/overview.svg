@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 208" width="1200" height="208" role="img" aria-labelledby="title">
+  <title id="title">FLAC3D 6.0 MCP | Local simulation and history extraction</title>
+  <defs>
+    <linearGradient id="sky"><stop stop-color="#10243a"/><stop offset="1" stop-color="#123c50"/></linearGradient>
+    <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse">
+      <path d="M0 26V0H26" stroke="#7bb6c4" fill="none" opacity=".16"/>
+    </pattern>
+    <g id="face" stroke="#9bfff1" stroke-width="1.1">
+      <path d="M0 0H96V96H0Z"/>
+      <path d="M16 0V96M32 0V96M48 0V96M64 0V96M80 0V96M0 16H96M0 32H96M0 48H96M0 64H96M0 80H96" opacity=".65" fill="none"/>
+    </g>
+  </defs>
+  <rect width="1200" height="208" rx="14" fill="url(#sky)"/>
+  <rect x="600" width="600" height="208" fill="url(#grid)"/>
+  <g font-family="Arial, sans-serif">
+    <text x="52" y="50" font-size="17" letter-spacing="3.1" font-weight="bold" fill="#78e3d4">LOCAL MCP SERVER</text>
+    <text x="49" y="122" font-size="67" font-weight="bold" fill="#f5fbff">FLAC3D 6.0 <tspan fill="#78e3d4">MCP</tspan></text>
+    <text x="52" y="168" font-size="22" fill="#c6dbea">Run models  /  Track jobs  /  Read histories</text>
+  </g>
+  <g transform="translate(905 103)">
+    <path d="M-240 -7H-108L-87 7M85 4H129L164 -31H248M89 30H159L186 57H243" stroke="#73d5cc" stroke-width="1.5" fill="none" stroke-dasharray="5 6"/>
+    <g fill="#81e8df"><circle cx="-240" cy="-7" r="5"/><circle cx="248" cy="-31" r="5"/><circle cx="243" cy="57" r="5"/></g>
+    <use href="#face" transform="matrix(.9 .41 -.9 .41 0 -86)" fill="#237e87"/>
+    <use href="#face" transform="matrix(.9 .41 0 .98 -86.4 -46.64)" fill="#18606d"/>
+    <use href="#face" transform="matrix(.9 -.41 0 .98 0 -7.28)" fill="#124656"/>
+    <path d="M-57.6 -2.16l14.4 6.56v15.68l-14.4 -6.56Z" fill="#ffd491"/>
+  </g>
+</svg>

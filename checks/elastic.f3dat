@@ -1,0 +1,17 @@
+model new
+model largestrain off
+model precision 8
+zone create brick size 1 1 1
+zone cmodel assign elastic
+zone property density 2500 bulk 2e8 shear 1e8
+zone gridpoint fix velocity-x
+zone gridpoint fix velocity-y
+zone gridpoint fix velocity-z range position-z 0
+zone gridpoint fix velocity-z -1e-5 range position-z 1
+fish define axial_strain
+    axial_strain = gp.disp.z(gp.near(0,0,1))
+end
+zone history name 'axial_stress' stress-zz zoneid 1
+fish history name 'axial_strain' @axial_strain
+history interval 1
+model cycle 6
